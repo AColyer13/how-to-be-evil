@@ -16,7 +16,7 @@ The passage is *Republic* 414b–415d. Philosophers still argue whether Plato en
 
 ## The Defense
 
-A public myth that cannot be questioned is a political weapon. Citizens can honor a founding story and still demand facts about budgets, wars, and crimes. Education that treats students as bronze by nature is already the harm.
+A public myth that cannot be questioned is a political weapon. Citizens can honor a founding story and still demand facts about budgets, wars, and crimes. Education that treats students as bronze by nature is already the harm. See [[evil-for-a-good-cause]].
 
 ## Sources
 

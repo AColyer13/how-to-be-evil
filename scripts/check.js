@@ -74,10 +74,15 @@ if (!siteJs.includes("https://acolyer13.github.io/power-dynamics/")) {
 
 const counts = library.counts;
 if (counts.cases < 12) fail("too few cases");
-if (counts.theories < 8) fail("too few theories");
+if (counts.theories < 11) fail("too few theories");
 if (counts.today < 7) fail("too few today pages");
-if (counts.philosophy < 6) fail("too few philosophy pages");
-if (counts.defense < 5) fail("too few defense pages");
+if (counts.philosophy < 9) fail("too few philosophy pages");
+if (counts.defense < 7) fail("too few defense pages");
+["half-truths", "how-not-to-be-manipulated", "evil-for-a-good-cause"].forEach(function (slug) {
+  if (!library.pages.some(function (page) { return page.slug === slug; })) {
+    fail("missing required page: " + slug);
+  }
+});
 if (counts.sources < 12) fail("too few sources");
 
 const readingTypes = { case: 1, theory: 1, today: 1, philosophy: 1, defense: 1 };

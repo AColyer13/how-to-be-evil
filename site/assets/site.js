@@ -191,7 +191,7 @@
       '<section class="section">' +
       "<h2>How to read a page</h2>" +
       "<p>Case, theory, today, philosophy, and defense pages use four parts: The Principle, The Mechanism, The Historical / Real-World Case, and The Defense. The Defense is the point of the page.</p>" +
-      '<p class="cross-links"><a href="#/syntheses/how-to-read-this-site">How to read this site</a> <a href="#/syntheses/proven-theory-allegation">Proven, theory, and allegation</a> <a href="#/about">About, sources, and limits</a></p>' +
+      '<p class="cross-links"><a href="#/defense/how-not-to-be-manipulated">How not to be manipulated?</a> <a href="#/theories/half-truths">Half-truths</a> <a href="#/philosophy/evil-for-a-good-cause">Being evil for a good cause</a> <a href="#/syntheses/how-to-read-this-site">How to read this site</a> <a href="#/syntheses/proven-theory-allegation">Proven, theory, and allegation</a> <a href="#/about">About, sources, and limits</a></p>' +
       "</section>";
   }
 

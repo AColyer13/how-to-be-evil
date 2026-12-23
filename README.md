@@ -12,7 +12,9 @@ Intended URL: https://acolyer13.github.io/how-to-be-evil/
 - Theories that try to explain those cases, labeled as theories
 - Present-day trickery: scams, disinformation, dark patterns, algorithmic amplification, deepfakes, romance and investment fraud
 - Dangerous philosophy: ideas used to justify domination, with critiques
-- Defense: how to spot, check, and resist
+- Defense: how to spot, check, and resist, including the overview “How not to be manipulated?”
+- Half-truths: how a mostly true claim can still mislead
+- Being evil for a good cause: ambition is neutral; means and who pays the cost are not
 
 Proven cases are kept apart from theories and allegations. Contested claims are labeled. Sources are named.
 

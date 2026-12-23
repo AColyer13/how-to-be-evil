@@ -601,10 +601,13 @@ function build() {
   };
 
   if (library.counts.cases < 12) fail("expected at least 12 case pages");
-  if (library.counts.theories < 8) fail("expected at least 8 theory pages");
+  if (library.counts.theories < 11) fail("expected at least 11 theory pages");
   if (library.counts.today < 7) fail("expected at least 7 today pages");
-  if (library.counts.philosophy < 6) fail("expected at least 6 philosophy pages");
-  if (library.counts.defense < 5) fail("expected at least 5 defense pages");
+  if (library.counts.philosophy < 9) fail("expected at least 9 philosophy pages");
+  if (library.counts.defense < 7) fail("expected at least 7 defense pages");
+  ["half-truths", "how-not-to-be-manipulated", "evil-for-a-good-cause"].forEach(function (slug) {
+    if (!pagesBySlug[slug]) fail("missing required page: " + slug);
+  });
   if (library.counts.sources < 12) fail("expected at least 12 source pages");
 
   fs.writeFileSync(path.join(OUT, "data", "library.json"), JSON.stringify(library));

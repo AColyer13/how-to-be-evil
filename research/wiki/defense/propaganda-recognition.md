@@ -16,7 +16,7 @@ The Institute for Propaganda Analysis taught these devices in the late 1930s. Na
 
 ## The Defense
 
-Translate the slogan into a checkable sentence. Ask who paid. Look for the other half of the card. If the message needs you angry before you can check it, wait. See [[verify-before-sharing]].
+Translate the slogan into a checkable sentence. Ask who paid. Look for the other half of the card. If the message needs you angry before you can check it, wait. See [[verify-before-sharing]], [[half-truths]], and [[how-not-to-be-manipulated]].
 
 ## Sources
 

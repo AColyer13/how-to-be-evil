@@ -22,6 +22,7 @@ FTC 2024 data show investment and imposter scams as the largest reported loss bu
 - Do not share one-time codes.
 - If you already paid, contact the bank at once and report to the FTC and IC3.
 - Tell someone. Shame protects the thief.
+- For the full defense overview, see [[how-not-to-be-manipulated]].
 
 ## Sources
 

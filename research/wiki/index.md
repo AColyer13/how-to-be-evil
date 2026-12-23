@@ -54,6 +54,7 @@ Catalog of wiki pages. Entries inside a section are alphabetized by title.
 - [[bernays-public-relations]] — Bernays and engineered consent. DOCUMENTED historical practice; the ethics are contested.
 - [[cognitive-dissonance]] — Cognitive dissonance. THEORY.
 - [[dark-triad]] — Dark triad and psychopathy research. THEORY.
+- [[half-truths]] — Half-truths: the best lies are 90% truth. MIXED.
 - [[inoculation-prebunking]] — Inoculation and prebunking. THEORY with experimental support and stated limits.
 - [[propaganda-devices]] — Institute for Propaganda Analysis devices. THEORY.
 - [[thought-reform-lifton]] — Lifton’s eight themes of totalism. THEORY grounded in interviews after Chinese thought reform.
@@ -74,6 +75,7 @@ Catalog of wiki pages. Entries inside a section are alphabetized by title.
 
 ## Philosophy
 
+- [[evil-for-a-good-cause]] — Being evil for a good cause. THEORY.
 - [[machiavelli-appearance]] — Machiavelli on appearance and fear. CONTESTED interpretation of a documented text.
 - [[nazi-racial-doctrine]] — Nazi racial doctrine. DOCUMENTED ideology and crime.
 - [[nietzsche-misuse]] — Nietzsche, misread as a license to dominate. MIXED.
@@ -86,6 +88,7 @@ Catalog of wiki pages. Entries inside a section are alphabetized by title.
 ## Defense
 
 - [[high-control-groups]] — High-control groups: warning signs. THEORY as a checklist; DOCUMENTED when a court has found fraud, trafficking, or violence.
+- [[how-not-to-be-manipulated]] — How not to be manipulated?. DOCUMENTED as a gathering of this site’s defense pages and public warnings.
 - [[dark-pattern-recognition]] — How to recognize a dark pattern. DOCUMENTED as a user-side reading of the FTC staff report.
 - [[propaganda-recognition]] — How to recognize propaganda. THEORY applied as a public defense.
 - [[spot-a-scam]] — How to spot a scam. DOCUMENTED as a summary of FTC and SEC public warnings.

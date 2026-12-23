@@ -16,7 +16,7 @@ Show trials, COINTELPRO disruption, and corporate “earnings at any cost” cul
 
 ## The Defense
 
-Ask whether you would accept the same means from your opponent. If the method requires secrecy from the people in whose name it is done, the end is already in doubt. Keep bright lines: no fabricated evidence, no targeting of civilians, no theft dressed as strategy.
+Ask whether you would accept the same means from your opponent. If the method requires secrecy from the people in whose name it is done, the end is already in doubt. Keep bright lines: no fabricated evidence, no targeting of civilians, no theft dressed as strategy. See [[evil-for-a-good-cause]].
 
 ## Sources
 

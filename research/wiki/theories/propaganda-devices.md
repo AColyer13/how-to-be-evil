@@ -16,7 +16,7 @@ The Institute published from 1937 to 1942, as radio and mass politics grew loude
 
 ## The Defense
 
-Ask what the claim would look like in plain words. Who is the authority, and do they know this subject? What was left off the card? See [[propaganda-recognition]].
+Ask what the claim would look like in plain words. Who is the authority, and do they know this subject? What was left off the card? See [[propaganda-recognition]] and [[half-truths]].
 
 ## Sources
 
